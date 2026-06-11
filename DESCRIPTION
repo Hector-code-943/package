@@ -1,0 +1,15 @@
+Package: packagenul
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Hector", "",
+      email = "jane@example.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: un premier package faisant office de test.
+License: MIT
+Encoding: UTF-8
+LazyData: true
